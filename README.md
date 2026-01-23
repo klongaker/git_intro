@@ -1,1 +1,2 @@
 Kylee Longaker
+longakek@oregonstate.edu
